@@ -12,7 +12,7 @@ to install :
 2. cd to the translator_script dir \
 `cd /translator_script`
 3. run the executable \
-`./translator_script [yoursubfile.ass] [TheOutputFile.ass]` \
+`./translator_script [yoursubfile.ass] [TheOutputFile.ass]` 
 
 
 
